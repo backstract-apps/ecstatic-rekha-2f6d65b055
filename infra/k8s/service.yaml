@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ecstatic-rekha-2f6d65b055-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: ecstatic-rekha-2f6d65b055
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
